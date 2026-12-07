@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:08:03.911101Z",
+  "generated_at": "2026-12-07T23:26:00.224304Z",
   "localities": {
     "visviri": {
       "indice": "visviri",
@@ -17,15 +17,15 @@
         ],
         "temperature_2m_max": [
           22.0,
+          23.0,
+          23.0,
           22.0,
-          22.0,
-          22.0,
-          21.0
+          23.0
         ],
         "temperature_2m_min": [
-          null,
-          -1.0,
           -2.0,
+          -3.0,
+          -3.0,
           -2.0,
           -2.0
         ],
@@ -38,24 +38,19 @@
         ],
         "wind_speed_10m_max": [
           60.0,
-          60.0,
           40.0,
+          60.0,
           60.0,
           60.0
         ],
         "weather_code": [
-          95,
           3,
-          2,
+          3,
+          0,
           0,
           0
         ],
         "__summary_text": [
-          [
-            "DESPEJADO VARIANDO A NUBOSIDAD PARCIAL",
-            "NUBLADO Y PROBABLE TORMENTA EL&EACUTE;CTRICA CON VIENTO ENTRE 40 Y 60 KM/H",
-            "NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H"
-          ],
           [
             "NUBOSIDAD PARCIAL",
             "NUBLADO CON VIENTO ENTRE 40 Y 60 KM/H",
@@ -63,6 +58,12 @@
           ],
           [
             "NUBOSIDAD PARCIAL",
+            "NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H",
+            "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H"
+          ],
+          [
+            "DESPEJADO",
+            "DESPEJADO CON VIENTO ENTRE 40 Y 60 KM/H",
             "DESPEJADO CON VIENTO ENTRE 25 Y 40 KM/H"
           ],
           [
@@ -96,16 +97,16 @@
         "temperature_2m_max": [
           28.0,
           27.0,
+          27.0,
           28.0,
-          29.0,
-          29.0
+          28.0
         ],
         "temperature_2m_min": [
-          null,
+          24.0,
           23.0,
-          22.0,
-          22.0,
-          22.0
+          24.0,
+          24.0,
+          24.0
         ],
         "precipitation_sum": [
           0.0,
@@ -151,7 +152,7 @@
           [
             "CUBIERTO",
             "DESPEJADO CON VIENTO ENTRE 25 Y 40 KM/H",
-            "NUBLADO"
+            "DESPEJADO VARIANDO A NUBLADO"
           ]
         ]
       },
@@ -172,17 +173,17 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          17.0,
-          17.0,
           18.0,
+          19.0,
           18.0,
+          19.0,
           18.0
         ],
         "temperature_2m_min": [
-          null,
-          6.0,
-          5.0,
+          8.0,
           7.0,
+          9.0,
+          8.0,
           7.0
         ],
         "precipitation_sum": [
@@ -202,16 +203,11 @@
         "weather_code": [
           3,
           3,
-          2,
+          0,
           0,
           0
         ],
         "__summary_text": [
-          [
-            "DESPEJADO",
-            "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H VARIANDO A NUBLADO",
-            "NUBOSIDAD PARCIAL"
-          ],
           [
             "NUBOSIDAD PARCIAL",
             "NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H",
@@ -219,8 +215,11 @@
           ],
           [
             "NUBOSIDAD PARCIAL",
-            "DESPEJADO CON VIENTO ENTRE 25 Y 40 KM/H",
-            "DESPEJADO"
+            "NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H"
+          ],
+          [
+            "DESPEJADO",
+            "DESPEJADO CON VIENTO ENTRE 25 Y 40 KM/H"
           ],
           [
             "DESPEJADO",
@@ -249,18 +248,18 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          24.0,
+          26.0,
+          26.0,
+          26.0,
           25.0,
-          24.0,
-          24.0,
-          22.0
+          25.0
         ],
         "temperature_2m_min": [
-          null,
-          2.0,
-          3.0,
-          4.0,
-          4.0
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          2.0
         ],
         "precipitation_sum": [
           0.0,
@@ -279,7 +278,7 @@
         "weather_code": [
           2,
           2,
-          2,
+          0,
           0,
           0
         ],
@@ -290,12 +289,12 @@
             "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H"
           ],
           [
-            "DESPEJADO",
-            "NUBOSIDAD PARCIAL CON VIENTO ENTRE 40 Y 60 KM/H",
-            "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H"
+            "NUBOSIDAD PARCIAL",
+            "DESPEJADO CON VIENTO ENTRE 40 Y 60 KM/H",
+            "DESPEJADO CON VIENTO ENTRE 25 Y 40 KM/H"
           ],
           [
-            "NUBOSIDAD PARCIAL",
+            "DESPEJADO",
             "DESPEJADO CON VIENTO ENTRE 40 Y 60 KM/H",
             "DESPEJADO CON VIENTO ENTRE 25 Y 40 KM/H"
           ],
@@ -329,17 +328,17 @@
         ],
         "temperature_2m_max": [
           27.0,
-          26.0,
-          26.0,
-          26.0,
-          27.0
+          27.0,
+          27.0,
+          28.0,
+          28.0
         ],
         "temperature_2m_min": [
-          null,
           23.0,
           23.0,
           23.0,
-          24.0
+          23.0,
+          23.0
         ],
         "precipitation_sum": [
           0.0,
@@ -364,14 +363,10 @@
         ],
         "__summary_text": [
           [
-            "NUBLADO VARIANDO A DESPEJADO",
-            "DESPEJADO VARIANDO A NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H",
-            "CUBIERTO"
-          ],
-          [
             "CUBIERTO",
-            "NUBLADO VARIANDO A DESPEJADO",
-            "DESPEJADO VARIANDO A NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H"
+            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H",
+            "NUBOSIDAD PARCIAL VARIANDO A NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H",
+            "NUBLADO"
           ],
           [
             "CUBIERTO",
@@ -380,8 +375,13 @@
           ],
           [
             "CUBIERTO",
+            "NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H"
+          ],
+          [
+            "CUBIERTO",
             "NUBLADO",
-            "NUBLADO VARIANDO A DESPEJADO CON VIENTO ENTRE 25 Y 40 KM/H"
+            "DESPEJADO CON VIENTO ENTRE 25 Y 40 KM/H",
+            "DESPEJADO VARIANDO A NUBLADO"
           ],
           [
             "CUBIERTO",
@@ -411,15 +411,15 @@
           34.0,
           34.0,
           33.0,
-          32.0,
-          32.0
+          33.0,
+          33.0
         ],
         "temperature_2m_min": [
-          null,
-          12.0,
-          12.0,
-          12.0,
-          12.0
+          10.0,
+          11.0,
+          10.0,
+          11.0,
+          11.0
         ],
         "precipitation_sum": [
           0.0,
@@ -477,18 +477,18 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          23.0,
-          24.0,
-          24.0,
-          24.0,
-          23.0
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          24.0
         ],
         "temperature_2m_min": [
-          null,
-          2.0,
-          1.0,
-          1.0,
-          -2.0
+          -3.0,
+          -6.0,
+          -5.0,
+          -5.0,
+          -4.0
         ],
         "precipitation_sum": [
           0.0,
@@ -556,18 +556,18 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
+          27.0,
+          27.0,
           26.0,
-          25.0,
-          25.0,
-          25.0,
+          26.0,
           26.0
         ],
         "temperature_2m_min": [
-          null,
           22.0,
-          21.0,
           22.0,
-          20.0
+          22.0,
+          22.0,
+          22.0
         ],
         "precipitation_sum": [
           0.0,
@@ -592,22 +592,23 @@
         ],
         "__summary_text": [
           [
+            "CUBIERTO",
             "NUBLADO",
-            "NUBLADO VARIANDO A DESPEJADO CON VIENTO ENTRE 25 Y 40 KM/H"
+            "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H"
           ],
           [
             "CUBIERTO",
-            "NUBLADO",
-            "DESPEJADO VARIANDO A NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H"
-          ],
-          [
-            "CUBIERTO",
-            "NUBLADO",
-            "NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H"
+            "NUBOSIDAD PARCIAL VARIANDO A NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H"
           ],
           [
             "CUBIERTO",
             "NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H"
+          ],
+          [
+            "CUBIERTO",
+            "NUBLADO VARIANDO A DESPEJADO",
+            "DESPEJADO CON VIENTO ENTRE 25 Y 40 KM/H",
+            "DESPEJADO VARIANDO A NUBLADO"
           ],
           [
             "CUBIERTO",
@@ -636,16 +637,16 @@
         "temperature_2m_max": [
           27.0,
           27.0,
-          27.0,
           25.0,
-          25.0
+          26.0,
+          26.0
         ],
         "temperature_2m_min": [
-          null,
-          6.0,
+          7.0,
+          8.0,
           7.0,
           7.0,
-          6.0
+          8.0
         ],
         "precipitation_sum": [
           0.0,
@@ -665,8 +666,8 @@
           0,
           0,
           0,
-          0,
-          0
+          2,
+          2
         ],
         "__summary_text": [
           [
@@ -683,11 +684,13 @@
           ],
           [
             "DESPEJADO CON VIENTO ENTRE 25 Y 40 KM/H",
-            "DESPEJADO CON VIENTO ENTRE 40 Y 60 KM/H"
+            "NUBOSIDAD PARCIAL CON VIENTO ENTRE 40 Y 60 KM/H",
+            "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H"
           ],
           [
-            "DESPEJADO CON VIENTO ENTRE 25 Y 40 KM/H",
-            "DESPEJADO CON VIENTO ENTRE 40 Y 60 KM/H"
+            "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H",
+            "DESPEJADO CON VIENTO ENTRE 40 Y 60 KM/H",
+            "DESPEJADO CON VIENTO ENTRE 25 Y 40 KM/H"
           ]
         ]
       },
@@ -711,15 +714,15 @@
           30.0,
           31.0,
           31.0,
-          30.0,
-          29.0
+          31.0,
+          30.0
         ],
         "temperature_2m_min": [
-          null,
-          7.0,
           6.0,
-          7.0,
-          6.0
+          6.0,
+          6.0,
+          5.0,
+          5.0
         ],
         "precipitation_sum": [
           0.0,
@@ -739,8 +742,8 @@
           0,
           0,
           0,
-          0,
-          0
+          2,
+          2
         ],
         "__summary_text": [
           [
@@ -757,11 +760,12 @@
           ],
           [
             "DESPEJADO",
-            "DESPEJADO CON VIENTO ENTRE 25 Y 40 KM/H"
+            "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H",
+            "NUBOSIDAD PARCIAL"
           ],
           [
-            "DESPEJADO",
-            "DESPEJADO CON VIENTO ENTRE 25 Y 40 KM/H"
+            "NUBOSIDAD PARCIAL",
+            "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H"
           ]
         ]
       },
@@ -782,18 +786,18 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
+          30.0,
+          30.0,
+          29.0,
           28.0,
-          28.0,
-          27.0,
-          26.0,
-          27.0
+          28.0
         ],
         "temperature_2m_min": [
-          null,
-          20.0,
           21.0,
-          20.0,
-          20.0
+          22.0,
+          22.0,
+          21.0,
+          21.0
         ],
         "precipitation_sum": [
           0.0,
@@ -814,32 +818,37 @@
           3,
           3,
           3,
-          2
+          3
         ],
         "__summary_text": [
           [
-            "NUBLADO",
-            "NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H"
-          ],
-          [
-            "NUBLADO",
+            "DESPEJADO VARIANDO A CUBIERTO",
             "NUBLADO VARIANDO A DESPEJADO",
-            "DESPEJADO VARIANDO A NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H",
-            "NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H"
-          ],
-          [
-            "NUBLADO",
             "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H",
-            "NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H"
+            "DESPEJADO CON VIENTO ENTRE 25 Y 40 KM/H"
           ],
           [
-            "NUBLADO",
-            "NUBOSIDAD PARCIAL",
+            "DESPEJADO VARIANDO A CUBIERTO",
+            "NUBLADO VARIANDO A DESPEJADO",
             "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H"
           ],
           [
-            "NUBOSIDAD PARCIAL",
-            "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H"
+            "NUBOSIDAD PARCIAL VARIANDO A CUBIERTO",
+            "NUBLADO VARIANDO A DESPEJADO",
+            "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H",
+            "NUBOSIDAD PARCIAL"
+          ],
+          [
+            "NUBOSIDAD PARCIAL VARIANDO A CUBIERTO",
+            "NUBLADO VARIANDO A DESPEJADO",
+            "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H",
+            "DESPEJADO"
+          ],
+          [
+            "DESPEJADO VARIANDO A NUBLADO",
+            "NUBLADO VARIANDO A DESPEJADO",
+            "DESPEJADO CON VIENTO ENTRE 25 Y 40 KM/H",
+            "DESPEJADO"
           ]
         ]
       },
@@ -861,17 +870,17 @@
         ],
         "temperature_2m_max": [
           26.0,
-          25.0,
-          25.0,
           26.0,
-          28.0
+          28.0,
+          27.0,
+          26.0
         ],
         "temperature_2m_min": [
-          null,
-          19.0,
-          20.0,
-          20.0,
-          20.0
+          22.0,
+          22.0,
+          21.0,
+          21.0,
+          21.0
         ],
         "precipitation_sum": [
           0.0,
@@ -896,6 +905,13 @@
         ],
         "__summary_text": [
           [
+            "NUBLADO VARIANDO A CUBIERTO",
+            "NUBLADO",
+            "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H",
+            "NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H"
+          ],
+          [
+            "NUBLADO VARIANDO A CUBIERTO",
             "NUBLADO",
             "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H",
             "NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H"
@@ -903,23 +919,20 @@
           [
             "CUBIERTO",
             "NUBLADO VARIANDO A NUBOSIDAD PARCIAL",
-            "NUBOSIDAD PARCIAL VARIANDO A NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H",
-            "NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H"
-          ],
-          [
-            "CUBIERTO",
-            "NUBLADO",
             "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H",
-            "NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H"
+            "NUBOSIDAD PARCIAL VARIANDO A NUBLADO"
           ],
           [
             "CUBIERTO",
-            "NUBLADO",
-            "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H"
+            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL",
+            "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H",
+            "NUBOSIDAD PARCIAL VARIANDO A NUBLADO"
           ],
           [
             "NUBLADO",
-            "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H"
+            "NUBLADO VARIANDO A DESPEJADO",
+            "DESPEJADO CON VIENTO ENTRE 25 Y 40 KM/H",
+            "DESPEJADO VARIANDO A NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H"
           ]
         ]
       },
@@ -940,18 +953,18 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
+          27.0,
+          27.0,
           26.0,
           26.0,
-          26.0,
-          25.0,
           26.0
         ],
         "temperature_2m_min": [
-          null,
-          20.0,
+          21.0,
           19.0,
           20.0,
-          20.0
+          21.0,
+          22.0
         ],
         "precipitation_sum": [
           0.0,
@@ -976,15 +989,9 @@
         ],
         "__summary_text": [
           [
-            "CUBIERTO VARIANDO A NUBLADO",
-            "NUBOSIDAD PARCIAL VARIANDO A DESPEJADO",
-            "NUBOSIDAD PARCIAL"
-          ],
-          [
-            "NUBOSIDAD PARCIAL VARIANDO A CUBIERTO",
-            "CUBIERTO VARIANDO A NUBOSIDAD PARCIAL",
-            "DESPEJADO",
-            "NUBOSIDAD PARCIAL"
+            "CUBIERTO",
+            "CUBIERTO VARIANDO A DESPEJADO",
+            "DESPEJADO"
           ],
           [
             "DESPEJADO VARIANDO A CUBIERTO",
@@ -993,12 +1000,19 @@
           ],
           [
             "NUBOSIDAD PARCIAL VARIANDO A CUBIERTO",
-            "CUBIERTO VARIANDO A NUBOSIDAD PARCIAL",
+            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL",
             "NUBOSIDAD PARCIAL"
           ],
           [
-            "NUBLADO",
+            "CUBIERTO",
+            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL",
             "NUBOSIDAD PARCIAL"
+          ],
+          [
+            "NUBLADO VARIANDO A CUBIERTO",
+            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL",
+            "DESPEJADO",
+            "NUBOSIDAD PARCIAL VARIANDO A NUBLADO"
           ]
         ]
       },
@@ -1020,17 +1034,17 @@
         ],
         "temperature_2m_max": [
           26.0,
+          28.0,
           26.0,
-          27.0,
           25.0,
-          24.0
+          23.0
         ],
         "temperature_2m_min": [
-          null,
           14.0,
           14.0,
-          15.0,
-          12.0
+          14.0,
+          14.0,
+          11.0
         ],
         "precipitation_sum": [
           0.0,
@@ -1047,28 +1061,30 @@
           null
         ],
         "weather_code": [
-          2,
           0,
           2,
-          2,
+          3,
+          3,
           3
         ],
         "__summary_text": [
+          [
+            "DESPEJADO"
+          ],
           [
             "DESPEJADO",
             "NUBOSIDAD PARCIAL"
           ],
           [
-            "DESPEJADO"
-          ],
-          [
             "NUBOSIDAD PARCIAL",
-            "DESPEJADO"
+            "NUBLADO"
           ],
           [
+            "NUBLADO",
             "NUBOSIDAD PARCIAL"
           ],
           [
+            "NUBOSIDAD PARCIAL",
             "NUBLADO"
           ]
         ]
@@ -1090,18 +1106,18 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          23.0,
-          23.0,
-          23.0,
-          22.0,
-          22.0
+          25.0,
+          25.0,
+          24.0,
+          24.0,
+          24.0
         ],
         "temperature_2m_min": [
-          null,
-          19.0,
+          18.0,
+          18.0,
           17.0,
           17.0,
-          18.0
+          17.0
         ],
         "precipitation_sum": [
           0.0,
@@ -1126,15 +1142,9 @@
         ],
         "__summary_text": [
           [
-            "CUBIERTO VARIANDO A NUBOSIDAD PARCIAL",
-            "DESPEJADO",
-            "DESPEJADO VARIANDO A NUBLADO"
-          ],
-          [
             "CUBIERTO",
             "CUBIERTO VARIANDO A DESPEJADO",
-            "DESPEJADO",
-            "NUBOSIDAD PARCIAL"
+            "DESPEJADO"
           ],
           [
             "DESPEJADO VARIANDO A CUBIERTO",
@@ -1143,12 +1153,17 @@
           ],
           [
             "NUBOSIDAD PARCIAL VARIANDO A CUBIERTO",
-            "CUBIERTO VARIANDO A NUBOSIDAD PARCIAL",
+            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL",
             "NUBOSIDAD PARCIAL",
-            "NUBOSIDAD PARCIAL VARIANDO A NUBLADO"
+            "NUBLADO VARIANDO A CUBIERTO"
           ],
           [
-            "NUBLADO",
+            "CUBIERTO",
+            "NUBOSIDAD PARCIAL"
+          ],
+          [
+            "NUBLADO VARIANDO A CUBIERTO",
+            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL",
             "NUBOSIDAD PARCIAL"
           ]
         ]
@@ -1170,18 +1185,18 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          23.0,
-          23.0,
+          24.0,
+          25.0,
           25.0,
           23.0,
-          23.0
+          24.0
         ],
         "temperature_2m_min": [
-          null,
           20.0,
-          20.0,
-          20.0,
-          18.0
+          19.0,
+          18.0,
+          19.0,
+          19.0
         ],
         "precipitation_sum": [
           0.0,
@@ -1206,27 +1221,28 @@
         ],
         "__summary_text": [
           [
+            "CUBIERTO",
             "CUBIERTO VARIANDO A NUBLADO",
+            "DESPEJADO"
+          ],
+          [
+            "DESPEJADO VARIANDO A NUBLADO",
+            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL",
             "DESPEJADO",
-            "DESPEJADO VARIANDO A NUBLADO"
+            "NUBOSIDAD PARCIAL"
+          ],
+          [
+            "NUBOSIDAD PARCIAL VARIANDO A NUBLADO",
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO"
           ],
           [
             "CUBIERTO",
-            "CUBIERTO VARIANDO A NUBLADO",
-            "NUBOSIDAD PARCIAL"
+            "NUBLADO"
           ],
           [
-            "DESPEJADO VARIANDO A CUBIERTO",
+            "NUBLADO VARIANDO A CUBIERTO",
             "NUBLADO VARIANDO A NUBOSIDAD PARCIAL",
-            "NUBOSIDAD PARCIAL"
-          ],
-          [
-            "DESPEJADO VARIANDO A CUBIERTO",
-            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL",
-            "NUBOSIDAD PARCIAL"
-          ],
-          [
-            "NUBLADO",
             "NUBOSIDAD PARCIAL"
           ]
         ]
@@ -1248,18 +1264,18 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          29.0,
-          29.0,
+          28.0,
           30.0,
           28.0,
-          26.0
+          27.0,
+          29.0
         ],
         "temperature_2m_min": [
-          null,
           17.0,
           16.0,
           16.0,
-          16.0
+          17.0,
+          18.0
         ],
         "precipitation_sum": [
           0.0,
@@ -1277,34 +1293,31 @@
         ],
         "weather_code": [
           3,
-          3,
           2,
+          3,
           3,
           3
         ],
         "__summary_text": [
           [
+            "NUBOSIDAD PARCIAL VARIANDO A CUBIERTO",
             "CUBIERTO VARIANDO A DESPEJADO",
-            "DESPEJADO",
-            "DESPEJADO VARIANDO A NUBOSIDAD PARCIAL"
-          ],
-          [
-            "CUBIERTO",
-            "CUBIERTO VARIANDO A DESPEJADO",
-            "DESPEJADO",
-            "NUBOSIDAD PARCIAL"
+            "DESPEJADO"
           ],
           [
             "NUBOSIDAD PARCIAL",
             "DESPEJADO"
           ],
           [
-            "NUBOSIDAD PARCIAL VARIANDO A NUBLADO",
-            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL",
-            "NUBOSIDAD PARCIAL"
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO"
           ],
           [
-            "NUBLADO",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO VARIANDO A CUBIERTO",
+            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL",
             "NUBOSIDAD PARCIAL"
           ]
         ]
@@ -1326,17 +1339,17 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
+          24.0,
+          24.0,
+          24.0,
           23.0,
-          24.0,
-          24.0,
-          24.0,
-          25.0
+          24.0
         ],
         "temperature_2m_min": [
-          null,
           16.0,
           17.0,
           18.0,
+          17.0,
           17.0
         ],
         "precipitation_sum": [
@@ -1350,38 +1363,37 @@
           40.0,
           40.0,
           40.0,
-          40.0,
-          40.0
+          null,
+          null
         ],
         "weather_code": [
           3,
-          3,
-          3,
           2,
-          3
+          3,
+          3,
+          2
         ],
         "__summary_text": [
           [
-            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL",
-            "DESPEJADO CON VIENTO ENTRE 25 Y 40 KM/H"
-          ],
-          [
-            "DESPEJADO",
+            "NUBOSIDAD PARCIAL",
             "NUBLADO VARIANDO A DESPEJADO",
             "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H"
           ],
           [
-            "NUBOSIDAD PARCIAL VARIANDO A NUBLADO",
             "NUBOSIDAD PARCIAL",
             "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H"
           ],
           [
             "NUBOSIDAD PARCIAL",
-            "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H"
+            "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H",
+            "NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H"
           ],
           [
-            "NUBLADO",
-            "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H"
+            "NUBLADO"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "DESPEJADO"
           ]
         ]
       },
@@ -1403,14 +1415,14 @@
         ],
         "temperature_2m_max": [
           28.0,
-          28.0,
           29.0,
+          28.0,
           27.0,
           28.0
         ],
         "temperature_2m_min": [
-          null,
-          15.0,
+          14.0,
+          14.0,
           15.0,
           16.0,
           16.0
@@ -1430,29 +1442,29 @@
           null
         ],
         "weather_code": [
-          0,
           2,
           2,
-          2,
-          3
+          3,
+          3,
+          2
         ],
         "__summary_text": [
           [
+            "NUBOSIDAD PARCIAL"
+          ],
+          [
+            "NUBOSIDAD PARCIAL"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
             "DESPEJADO"
-          ],
-          [
-            "DESPEJADO",
-            "NUBOSIDAD PARCIAL"
-          ],
-          [
-            "NUBOSIDAD PARCIAL"
-          ],
-          [
-            "NUBOSIDAD PARCIAL"
-          ],
-          [
-            "NUBLADO",
-            "NUBOSIDAD PARCIAL"
           ]
         ]
       },
@@ -1473,18 +1485,18 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          23.0,
-          23.0,
+          22.0,
           24.0,
+          23.0,
           23.0,
           23.0
         ],
         "temperature_2m_min": [
-          null,
-          16.0,
+          15.0,
           16.0,
           18.0,
-          17.0
+          17.0,
+          16.0
         ],
         "precipitation_sum": [
           0.0,
@@ -1509,23 +1521,23 @@
         ],
         "__summary_text": [
           [
-            "NUBOSIDAD PARCIAL VARIANDO A NUBLADO",
-            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL",
-            "DESPEJADO"
+            "DESPEJADO VARIANDO A NUBOSIDAD PARCIAL",
+            "NUBLADO",
+            "NUBOSIDAD PARCIAL"
           ],
           [
             "NUBOSIDAD PARCIAL",
             "NUBLADO"
           ],
           [
-            "NUBOSIDAD PARCIAL",
             "NUBLADO"
           ],
           [
             "NUBLADO"
           ],
           [
-            "NUBLADO"
+            "NUBLADO",
+            "NUBOSIDAD PARCIAL"
           ]
         ]
       },
@@ -1546,18 +1558,18 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          29.0,
           27.0,
-          27.0,
+          30.0,
+          26.0,
           25.0,
-          26.0
+          22.0
         ],
         "temperature_2m_min": [
-          null,
-          12.0,
-          12.0,
           14.0,
-          13.0
+          12.0,
+          13.0,
+          12.0,
+          10.0
         ],
         "precipitation_sum": [
           0.0,
@@ -1574,7 +1586,7 @@
           null
         ],
         "weather_code": [
-          0,
+          3,
           3,
           3,
           3,
@@ -1582,14 +1594,12 @@
         ],
         "__summary_text": [
           [
-            "DESPEJADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
             "DESPEJADO",
+            "NUBOSIDAD PARCIAL VARIANDO A NUBLADO",
+            "NUBLADO",
+            "NUBOSIDAD PARCIAL VARIANDO A DESPEJADO"
+          ],
+          [
             "NUBOSIDAD PARCIAL",
             "NUBLADO"
           ],
@@ -1598,6 +1608,10 @@
           ],
           [
             "NUBLADO"
+          ],
+          [
+            "NUBLADO",
+            "NUBOSIDAD PARCIAL"
           ]
         ]
       },
@@ -1618,18 +1632,18 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          28.0,
+          26.0,
           27.0,
-          27.0,
+          24.0,
           25.0,
           26.0
         ],
         "temperature_2m_min": [
-          null,
-          12.0,
-          12.0,
-          14.0,
-          13.0
+          13.0,
+          13.0,
+          16.0,
+          15.0,
+          14.0
         ],
         "precipitation_sum": [
           0.0,
@@ -1646,7 +1660,7 @@
           null
         ],
         "weather_code": [
-          2,
+          3,
           3,
           3,
           3,
@@ -1655,11 +1669,8 @@
         "__summary_text": [
           [
             "DESPEJADO VARIANDO A NUBOSIDAD PARCIAL",
-            "DESPEJADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
+            "NUBLADO",
+            "NUBOSIDAD PARCIAL VARIANDO A DESPEJADO"
           ],
           [
             "DESPEJADO",
@@ -1671,6 +1682,10 @@
           ],
           [
             "NUBLADO"
+          ],
+          [
+            "NUBLADO",
+            "NUBOSIDAD PARCIAL"
           ]
         ]
       },
@@ -1691,18 +1706,18 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          26.0,
-          26.0,
+          25.0,
           26.0,
           23.0,
-          24.0
+          24.0,
+          25.0
         ],
         "temperature_2m_min": [
-          null,
-          11.0,
           12.0,
+          12.0,
+          15.0,
           14.0,
-          12.0
+          13.0
         ],
         "precipitation_sum": [
           0.0,
@@ -1727,16 +1742,14 @@
         ],
         "__summary_text": [
           [
-            "NUBOSIDAD PARCIAL VARIANDO A NUBLADO",
-            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL",
-            "DESPEJADO"
+            "DESPEJADO VARIANDO A NUBOSIDAD PARCIAL",
+            "NUBLADO"
           ],
           [
             "NUBOSIDAD PARCIAL",
             "NUBLADO"
           ],
           [
-            "DESPEJADO",
             "NUBLADO"
           ],
           [
@@ -1766,17 +1779,17 @@
         ],
         "temperature_2m_max": [
           22.0,
-          24.0,
           23.0,
           22.0,
-          22.0
+          22.0,
+          23.0
         ],
         "temperature_2m_min": [
-          null,
           16.0,
-          16.0,
+          14.0,
           19.0,
-          18.0
+          18.0,
+          17.0
         ],
         "precipitation_sum": [
           0.0,
@@ -1801,12 +1814,7 @@
         ],
         "__summary_text": [
           [
-            "CUBIERTO",
-            "NUBLADO",
-            "NUBOSIDAD PARCIAL"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
+            "DESPEJADO VARIANDO A NUBOSIDAD PARCIAL",
             "NUBLADO"
           ],
           [
@@ -1817,8 +1825,11 @@
             "NUBLADO"
           ],
           [
-            "NUBOSIDAD PARCIAL",
             "NUBLADO"
+          ],
+          [
+            "NUBLADO",
+            "NUBOSIDAD PARCIAL"
           ]
         ]
       },
@@ -1839,495 +1850,17 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
+          22.0,
           21.0,
-          22.0,
-          22.0,
           20.0,
-          21.0
+          21.0,
+          20.0
         ],
         "temperature_2m_min": [
-          null,
-          12.0,
-          14.0,
+          10.0,
+          13.0,
           16.0,
-          12.0
-        ],
-        "precipitation_sum": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "wind_speed_10m_max": [
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "weather_code": [
-          3,
-          3,
-          3,
-          3,
-          2
-        ],
-        "__summary_text": [
-          [
-            "NUBLADO",
-            "NUBOSIDAD PARCIAL"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
-            "NUBLADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "DESPEJADO"
-          ]
-        ]
-      },
-      "horizon_days": 5
-    },
-    "vdelmar": {
-      "indice": "vdelmar",
-      "ciudad": "Vina del Mar",
-      "reg": "05",
-      "lat": -33.024,
-      "lon": -71.552,
-      "daily": {
-        "time": [
-          "2026-12-07",
-          "2026-12-08",
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11"
-        ],
-        "temperature_2m_max": [
-          23.0,
-          25.0,
-          24.0,
-          22.0,
-          24.0
-        ],
-        "temperature_2m_min": [
-          null,
           12.0,
-          13.0,
-          14.0,
-          12.0
-        ],
-        "precipitation_sum": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "wind_speed_10m_max": [
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "weather_code": [
-          3,
-          2,
-          3,
-          3,
-          2
-        ],
-        "__summary_text": [
-          [
-            "DESPEJADO VARIANDO A NUBLADO",
-            "NUBOSIDAD PARCIAL VARIANDO A DESPEJADO",
-            "DESPEJADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
-            "NUBLADO",
-            "NUBOSIDAD PARCIAL"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "DESPEJADO"
-          ]
-        ]
-      },
-      "horizon_days": 5
-    },
-    "valpo": {
-      "indice": "valpo",
-      "ciudad": "Valparaiso",
-      "reg": "05",
-      "lat": -33.047,
-      "lon": -71.613,
-      "daily": {
-        "time": [
-          "2026-12-07",
-          "2026-12-08",
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13"
-        ],
-        "temperature_2m_max": [
-          23.0,
-          24.0,
-          23.0,
-          21.0,
-          23.0,
-          null,
-          null
-        ],
-        "temperature_2m_min": [
-          null,
-          13.0,
-          14.0,
-          15.0,
-          13.0,
-          null,
-          null
-        ],
-        "precipitation_sum": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "wind_speed_10m_max": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "weather_code": [
-          3,
-          2,
-          3,
-          3,
-          2,
-          0,
-          0
-        ],
-        "__summary_text": [
-          [
-            "DESPEJADO VARIANDO A NUBLADO",
-            "NUBOSIDAD PARCIAL VARIANDO A DESPEJADO",
-            "DESPEJADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
-            "NUBLADO",
-            "NUBOSIDAD PARCIAL"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "DESPEJADO"
-          ],
-          [
-            "M&IACUTE;NIMA 8,1 HASTA 12 (FRESCO)<BR>M&AACUTE;XIMA 20,1 HASTA 24 (TEMPLADO)"
-          ],
-          [
-            "M&IACUTE;NIMA 12,1 HASTA 16 (LIGERAMENTE TEMPLADO)<BR>M&AACUTE;XIMA 20,1 HASTA 24 (TEMPLADO)"
-          ]
-        ]
-      },
-      "horizon_days": 7
-    },
-    "snantonio": {
-      "indice": "snantonio",
-      "ciudad": "San Antonio",
-      "reg": "05",
-      "lat": -33.593,
-      "lon": -71.607,
-      "daily": {
-        "time": [
-          "2026-12-07",
-          "2026-12-08",
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11"
-        ],
-        "temperature_2m_max": [
-          21.0,
-          23.0,
-          22.0,
-          20.0,
-          22.0
-        ],
-        "temperature_2m_min": [
-          null,
-          12.0,
-          13.0,
-          14.0,
-          12.0
-        ],
-        "precipitation_sum": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "wind_speed_10m_max": [
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "weather_code": [
-          3,
-          3,
-          3,
-          3,
-          2
-        ],
-        "__summary_text": [
-          [
-            "DESPEJADO VARIANDO A NUBLADO",
-            "NUBOSIDAD PARCIAL VARIANDO A DESPEJADO",
-            "DESPEJADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
-            "NUBLADO",
-            "NUBOSIDAD PARCIAL"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "DESPEJADO"
-          ]
-        ]
-      },
-      "horizon_days": 5
-    },
-    "stgoc": {
-      "indice": "stgoc",
-      "ciudad": "Santiago Centro",
-      "reg": "05m",
-      "lat": -33.448,
-      "lon": -70.669,
-      "daily": {
-        "time": [
-          "2026-12-07",
-          "2026-12-08",
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13"
-        ],
-        "temperature_2m_max": [
-          27.0,
-          26.0,
-          27.0,
-          21.0,
-          23.0,
-          null,
-          null
-        ],
-        "temperature_2m_min": [
-          null,
-          12.0,
-          13.0,
-          14.0,
-          13.0,
-          null,
-          null
-        ],
-        "precipitation_sum": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "wind_speed_10m_max": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "weather_code": [
-          3,
-          3,
-          3,
-          3,
-          3,
-          0,
-          0
-        ],
-        "__summary_text": [
-          [
-            "DESPEJADO",
-            "NUBOSIDAD PARCIAL, OCASIONALMENTE NUBLADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
-            "NUBLADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
-            "M&IACUTE;NIMA 12,1 HASTA 16 (LIGERAMENTE TEMPLADO)<BR>M&AACUTE;XIMA 20,1 HASTA 24 (TEMPLADO)"
-          ],
-          [
-            "M&IACUTE;NIMA 8,1 HASTA 12 (FRESCO)<BR>M&AACUTE;XIMA 20,1 HASTA 24 (TEMPLADO)"
-          ]
-        ]
-      },
-      "horizon_days": 7
-    },
-    "stgon": {
-      "indice": "stgon",
-      "ciudad": "Santiago Norte",
-      "reg": "05m",
-      "lat": -33.366,
-      "lon": -70.676,
-      "daily": {
-        "time": [
-          "2026-12-07",
-          "2026-12-08",
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11"
-        ],
-        "temperature_2m_max": [
-          29.0,
-          27.0,
-          27.0,
-          22.0,
-          24.0
-        ],
-        "temperature_2m_min": [
-          null,
-          11.0,
-          12.0,
-          13.0,
-          12.0
-        ],
-        "precipitation_sum": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "wind_speed_10m_max": [
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "weather_code": [
-          3,
-          3,
-          3,
-          3,
-          3
-        ],
-        "__summary_text": [
-          [
-            "DESPEJADO",
-            "NUBOSIDAD PARCIAL, OCASIONALMENTE NUBLADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
-            "NUBLADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ]
-        ]
-      },
-      "horizon_days": 5
-    },
-    "stgoo": {
-      "indice": "stgoo",
-      "ciudad": "Santiago Oriente",
-      "reg": "05m",
-      "lat": -33.437,
-      "lon": -70.65,
-      "daily": {
-        "time": [
-          "2026-12-07",
-          "2026-12-08",
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11"
-        ],
-        "temperature_2m_max": [
-          27.0,
-          26.0,
-          27.0,
-          21.0,
-          23.0
-        ],
-        "temperature_2m_min": [
-          null,
-          13.0,
-          14.0,
-          15.0,
           14.0
         ],
         "precipitation_sum": [
@@ -2353,15 +1886,342 @@
         ],
         "__summary_text": [
           [
+            "DESPEJADO VARIANDO A NUBOSIDAD PARCIAL",
+            "NUBLADO"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO",
+            "NUBOSIDAD PARCIAL"
+          ]
+        ]
+      },
+      "horizon_days": 5
+    },
+    "vdelmar": {
+      "indice": "vdelmar",
+      "ciudad": "Vina del Mar",
+      "reg": "05",
+      "lat": -33.024,
+      "lon": -71.552,
+      "daily": {
+        "time": [
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "temperature_2m_max": [
+          21.0,
+          22.0,
+          21.0,
+          22.0,
+          21.0
+        ],
+        "temperature_2m_min": [
+          12.0,
+          14.0,
+          15.0,
+          13.0,
+          14.0
+        ],
+        "precipitation_sum": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wind_speed_10m_max": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "weather_code": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "__summary_text": [
+          [
+            "DESPEJADO VARIANDO A NUBOSIDAD PARCIAL",
+            "NUBLADO"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO",
+            "NUBOSIDAD PARCIAL"
+          ],
+          [
             "DESPEJADO",
-            "NUBOSIDAD PARCIAL, OCASIONALMENTE NUBLADO"
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO",
+            "NUBOSIDAD PARCIAL"
+          ]
+        ]
+      },
+      "horizon_days": 5
+    },
+    "valpo": {
+      "indice": "valpo",
+      "ciudad": "Valparaiso",
+      "reg": "05",
+      "lat": -33.047,
+      "lon": -71.613,
+      "daily": {
+        "time": [
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-12",
+          "2026-12-13"
+        ],
+        "temperature_2m_max": [
+          21.0,
+          22.0,
+          21.0,
+          22.0,
+          21.0,
+          null,
+          null
+        ],
+        "temperature_2m_min": [
+          12.0,
+          14.0,
+          15.0,
+          13.0,
+          14.0,
+          null,
+          null
+        ],
+        "precipitation_sum": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wind_speed_10m_max": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "weather_code": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          0,
+          0
+        ],
+        "__summary_text": [
+          [
+            "DESPEJADO VARIANDO A NUBOSIDAD PARCIAL",
+            "NUBLADO"
           ],
           [
             "NUBOSIDAD PARCIAL",
             "NUBLADO"
           ],
           [
+            "NUBLADO",
+            "NUBOSIDAD PARCIAL"
+          ],
+          [
+            "DESPEJADO",
             "NUBOSIDAD PARCIAL",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO",
+            "NUBOSIDAD PARCIAL"
+          ],
+          [
+            "M&IACUTE;NIMA 12,1 HASTA 16 (LIGERAMENTE TEMPLADO)<BR>M&AACUTE;XIMA 20,1 HASTA 24 (TEMPLADO)"
+          ],
+          [
+            "M&IACUTE;NIMA 12,1 HASTA 16 (LIGERAMENTE TEMPLADO)<BR>M&AACUTE;XIMA 20,1 HASTA 24 (TEMPLADO)"
+          ]
+        ]
+      },
+      "horizon_days": 7
+    },
+    "snantonio": {
+      "indice": "snantonio",
+      "ciudad": "San Antonio",
+      "reg": "05",
+      "lat": -33.593,
+      "lon": -71.607,
+      "daily": {
+        "time": [
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "temperature_2m_max": [
+          21.0,
+          21.0,
+          20.0,
+          21.0,
+          20.0
+        ],
+        "temperature_2m_min": [
+          11.0,
+          13.0,
+          14.0,
+          12.0,
+          13.0
+        ],
+        "precipitation_sum": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wind_speed_10m_max": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "weather_code": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "__summary_text": [
+          [
+            "DESPEJADO VARIANDO A NUBOSIDAD PARCIAL",
+            "NUBLADO",
+            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO",
+            "NUBOSIDAD PARCIAL"
+          ],
+          [
+            "DESPEJADO",
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO",
+            "NUBOSIDAD PARCIAL"
+          ]
+        ]
+      },
+      "horizon_days": 5
+    },
+    "stgoc": {
+      "indice": "stgoc",
+      "ciudad": "Santiago Centro",
+      "reg": "05m",
+      "lat": -33.448,
+      "lon": -70.669,
+      "daily": {
+        "time": [
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-12",
+          "2026-12-13"
+        ],
+        "temperature_2m_max": [
+          25.0,
+          27.0,
+          21.0,
+          23.0,
+          20.0,
+          null,
+          null
+        ],
+        "temperature_2m_min": [
+          11.0,
+          13.0,
+          14.0,
+          13.0,
+          13.0,
+          null,
+          null
+        ],
+        "precipitation_sum": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wind_speed_10m_max": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "weather_code": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          0,
+          0
+        ],
+        "__summary_text": [
+          [
+            "DESPEJADO VARIANDO A NUBOSIDAD PARCIAL",
+            "NUBLADO",
+            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "DESPEJADO",
             "NUBLADO"
           ],
           [
@@ -2370,6 +2230,164 @@
           [
             "NUBOSIDAD PARCIAL",
             "NUBLADO"
+          ],
+          [
+            "NUBLADO"
+          ],
+          [
+            "M&IACUTE;NIMA 8,1 HASTA 12 (FRESCO)<BR>M&AACUTE;XIMA 20,1 HASTA 24 (TEMPLADO)"
+          ],
+          [
+            "M&IACUTE;NIMA 8,1 HASTA 12 (FRESCO)<BR>M&AACUTE;XIMA 24,1 HASTA 28 (MODERADAMENTE CALUROSO)"
+          ]
+        ]
+      },
+      "horizon_days": 7
+    },
+    "stgon": {
+      "indice": "stgon",
+      "ciudad": "Santiago Norte",
+      "reg": "05m",
+      "lat": -33.366,
+      "lon": -70.676,
+      "daily": {
+        "time": [
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "temperature_2m_max": [
+          26.0,
+          28.0,
+          22.0,
+          24.0,
+          21.0
+        ],
+        "temperature_2m_min": [
+          10.0,
+          12.0,
+          13.0,
+          11.0,
+          12.0
+        ],
+        "precipitation_sum": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wind_speed_10m_max": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "weather_code": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "__summary_text": [
+          [
+            "DESPEJADO VARIANDO A NUBOSIDAD PARCIAL",
+            "NUBLADO",
+            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "DESPEJADO",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO"
+          ]
+        ]
+      },
+      "horizon_days": 5
+    },
+    "stgoo": {
+      "indice": "stgoo",
+      "ciudad": "Santiago Oriente",
+      "reg": "05m",
+      "lat": -33.437,
+      "lon": -70.65,
+      "daily": {
+        "time": [
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "temperature_2m_max": [
+          25.0,
+          27.0,
+          21.0,
+          23.0,
+          20.0
+        ],
+        "temperature_2m_min": [
+          12.0,
+          14.0,
+          15.0,
+          13.0,
+          14.0
+        ],
+        "precipitation_sum": [
+          0.0,
+          0.0,
+          2.0,
+          0.0,
+          2.0
+        ],
+        "wind_speed_10m_max": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "weather_code": [
+          3,
+          3,
+          61,
+          3,
+          61
+        ],
+        "__summary_text": [
+          [
+            "DESPEJADO VARIANDO A NUBOSIDAD PARCIAL",
+            "NUBLADO",
+            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO",
+            "NUBLADO Y CHUBASCOS AISLADOS"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO",
+            "NUBLADO Y CHUBASCOS AISLADOS"
           ]
         ]
       },
@@ -2390,17 +2408,390 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          27.0,
+          25.0,
           26.0,
-          27.0,
-          21.0,
-          23.0
+          20.0,
+          22.0,
+          21.0
         ],
         "temperature_2m_min": [
-          null,
           10.0,
+          12.0,
+          13.0,
+          11.0,
+          12.0
+        ],
+        "precipitation_sum": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wind_speed_10m_max": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "weather_code": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "__summary_text": [
+          [
+            "DESPEJADO VARIANDO A NUBOSIDAD PARCIAL",
+            "NUBLADO",
+            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "DESPEJADO",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO"
+          ]
+        ]
+      },
+      "horizon_days": 5
+    },
+    "stgop": {
+      "indice": "stgop",
+      "ciudad": "Santiago Poniente",
+      "reg": "05m",
+      "lat": -33.456,
+      "lon": -70.751,
+      "daily": {
+        "time": [
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "temperature_2m_max": [
+          25.0,
+          27.0,
+          21.0,
+          23.0,
+          20.0
+        ],
+        "temperature_2m_min": [
+          11.0,
+          13.0,
+          14.0,
+          12.0,
+          13.0
+        ],
+        "precipitation_sum": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wind_speed_10m_max": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "weather_code": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "__summary_text": [
+          [
+            "DESPEJADO VARIANDO A NUBOSIDAD PARCIAL",
+            "NUBLADO",
+            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "DESPEJADO",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO",
+            "NUBOSIDAD PARCIAL"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO"
+          ]
+        ]
+      },
+      "horizon_days": 5
+    },
+    "melipilla": {
+      "indice": "melipilla",
+      "ciudad": "Melipilla",
+      "reg": "05m",
+      "lat": -33.69,
+      "lon": -71.215,
+      "daily": {
+        "time": [
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "temperature_2m_max": [
+          24.0,
+          25.0,
+          19.0,
+          21.0,
+          18.0
+        ],
+        "temperature_2m_min": [
+          10.0,
+          12.0,
+          15.0,
+          12.0,
+          14.0
+        ],
+        "precipitation_sum": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wind_speed_10m_max": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "weather_code": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "__summary_text": [
+          [
+            "DESPEJADO VARIANDO A NUBOSIDAD PARCIAL",
+            "NUBLADO",
+            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO",
+            "NUBOSIDAD PARCIAL"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO"
+          ]
+        ]
+      },
+      "horizon_days": 5
+    },
+    "pichilemu": {
+      "indice": "pichilemu",
+      "ciudad": "Pichilemu",
+      "reg": "06",
+      "lat": -34.392,
+      "lon": -72.006,
+      "daily": {
+        "time": [
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "temperature_2m_max": [
+          21.0,
+          21.0,
+          17.0,
+          19.0,
+          20.0
+        ],
+        "temperature_2m_min": [
+          14.0,
+          13.0,
+          14.0,
+          12.0,
+          13.0
+        ],
+        "precipitation_sum": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wind_speed_10m_max": [
+          null,
+          40.0,
+          null,
+          null,
+          null
+        ],
+        "weather_code": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "__summary_text": [
+          [
+            "DESPEJADO VARIANDO A NUBOSIDAD PARCIAL",
+            "NUBLADO",
+            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "DESPEJADO",
+            "NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO",
+            "NUBOSIDAD PARCIAL"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "DESPEJADO",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO"
+          ]
+        ]
+      },
+      "horizon_days": 5
+    },
+    "rancagua": {
+      "indice": "rancagua",
+      "ciudad": "Rancagua",
+      "reg": "06",
+      "lat": -34.17,
+      "lon": -70.74,
+      "daily": {
+        "time": [
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "temperature_2m_max": [
+          24.0,
+          24.0,
+          19.0,
+          21.0,
+          18.0
+        ],
+        "temperature_2m_min": [
           11.0,
           12.0,
+          13.0,
+          11.0,
+          12.0
+        ],
+        "precipitation_sum": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wind_speed_10m_max": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "weather_code": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "__summary_text": [
+          [
+            "DESPEJADO VARIANDO A NUBOSIDAD PARCIAL",
+            "NUBLADO",
+            "NUBLADO VARIANDO A DESPEJADO"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO"
+          ]
+        ]
+      },
+      "horizon_days": 5
+    },
+    "snfernando": {
+      "indice": "snfernando",
+      "ciudad": "San Fernando",
+      "reg": "06",
+      "lat": -34.586,
+      "lon": -70.989,
+      "daily": {
+        "time": [
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "temperature_2m_max": [
+          24.0,
+          23.0,
+          18.0,
+          20.0,
+          17.0
+        ],
+        "temperature_2m_min": [
+          11.0,
+          11.0,
+          12.0,
+          10.0,
           11.0
         ],
         "precipitation_sum": [
@@ -2426,392 +2817,23 @@
         ],
         "__summary_text": [
           [
-            "NUBOSIDAD PARCIAL",
-            "NUBOSIDAD PARCIAL, OCASIONALMENTE NUBLADO",
-            "DESPEJADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
-            "NUBLADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ]
-        ]
-      },
-      "horizon_days": 5
-    },
-    "stgop": {
-      "indice": "stgop",
-      "ciudad": "Santiago Poniente",
-      "reg": "05m",
-      "lat": -33.456,
-      "lon": -70.751,
-      "daily": {
-        "time": [
-          "2026-12-07",
-          "2026-12-08",
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11"
-        ],
-        "temperature_2m_max": [
-          27.0,
-          26.0,
-          27.0,
-          21.0,
-          23.0
-        ],
-        "temperature_2m_min": [
-          null,
-          12.0,
-          13.0,
-          14.0,
-          13.0
-        ],
-        "precipitation_sum": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "wind_speed_10m_max": [
-          40.0,
-          null,
-          null,
-          null,
-          null
-        ],
-        "weather_code": [
-          3,
-          3,
-          3,
-          3,
-          3
-        ],
-        "__summary_text": [
-          [
-            "DESPEJADO",
-            "NUBOSIDAD PARCIAL, OCASIONALMENTE NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
-            "NUBLADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ]
-        ]
-      },
-      "horizon_days": 5
-    },
-    "melipilla": {
-      "indice": "melipilla",
-      "ciudad": "Melipilla",
-      "reg": "05m",
-      "lat": -33.69,
-      "lon": -71.215,
-      "daily": {
-        "time": [
-          "2026-12-07",
-          "2026-12-08",
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11"
-        ],
-        "temperature_2m_max": [
-          26.0,
-          25.0,
-          26.0,
-          21.0,
-          23.0
-        ],
-        "temperature_2m_min": [
-          null,
-          13.0,
-          13.0,
-          15.0,
-          14.0
-        ],
-        "precipitation_sum": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "wind_speed_10m_max": [
-          40.0,
-          null,
-          null,
-          null,
-          null
-        ],
-        "weather_code": [
-          2,
-          3,
-          3,
-          3,
-          3
-        ],
-        "__summary_text": [
-          [
-            "DESPEJADO",
-            "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H VARIANDO A DESPEJADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
+            "DESPEJADO VARIANDO A NUBOSIDAD PARCIAL",
             "NUBLADO",
-            "NUBOSIDAD PARCIAL"
+            "NUBLADO VARIANDO A DESPEJADO"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO"
           ],
           [
             "NUBOSIDAD PARCIAL",
             "DESPEJADO",
             "NUBLADO"
-          ]
-        ]
-      },
-      "horizon_days": 5
-    },
-    "pichilemu": {
-      "indice": "pichilemu",
-      "ciudad": "Pichilemu",
-      "reg": "06",
-      "lat": -34.392,
-      "lon": -72.006,
-      "daily": {
-        "time": [
-          "2026-12-07",
-          "2026-12-08",
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11"
-        ],
-        "temperature_2m_max": [
-          21.0,
-          21.0,
-          21.0,
-          19.0,
-          21.0
-        ],
-        "temperature_2m_min": [
-          null,
-          15.0,
-          13.0,
-          14.0,
-          13.0
-        ],
-        "precipitation_sum": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "wind_speed_10m_max": [
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "weather_code": [
-          3,
-          3,
-          3,
-          3,
-          2
-        ],
-        "__summary_text": [
-          [
-            "NUBLADO",
-            "NUBOSIDAD PARCIAL VARIANDO A DESPEJADO"
           ],
           [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
-            "NUBLADO",
-            "NUBOSIDAD PARCIAL"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "DESPEJADO"
-          ]
-        ]
-      },
-      "horizon_days": 5
-    },
-    "rancagua": {
-      "indice": "rancagua",
-      "ciudad": "Rancagua",
-      "reg": "06",
-      "lat": -34.17,
-      "lon": -70.74,
-      "daily": {
-        "time": [
-          "2026-12-07",
-          "2026-12-08",
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11"
-        ],
-        "temperature_2m_max": [
-          26.0,
-          23.0,
-          24.0,
-          19.0,
-          21.0
-        ],
-        "temperature_2m_min": [
-          null,
-          12.0,
-          12.0,
-          13.0,
-          13.0
-        ],
-        "precipitation_sum": [
-          0.0,
-          0.0,
-          0.0,
-          2.0,
-          0.0
-        ],
-        "wind_speed_10m_max": [
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "weather_code": [
-          3,
-          3,
-          3,
-          61,
-          3
-        ],
-        "__summary_text": [
-          [
-            "NUBOSIDAD PARCIAL, OCASIONALMENTE NUBLADO",
-            "DESPEJADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
-            "NUBLADO",
-            "NUBLADO Y CHUBASCOS AISLADOS"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ]
-        ]
-      },
-      "horizon_days": 5
-    },
-    "snfernando": {
-      "indice": "snfernando",
-      "ciudad": "San Fernando",
-      "reg": "06",
-      "lat": -34.586,
-      "lon": -70.989,
-      "daily": {
-        "time": [
-          "2026-12-07",
-          "2026-12-08",
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11"
-        ],
-        "temperature_2m_max": [
-          25.0,
-          23.0,
-          23.0,
-          17.0,
-          19.0
-        ],
-        "temperature_2m_min": [
-          null,
-          11.0,
-          11.0,
-          12.0,
-          12.0
-        ],
-        "precipitation_sum": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "wind_speed_10m_max": [
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "weather_code": [
-          3,
-          3,
-          3,
-          3,
-          3
-        ],
-        "__summary_text": [
-          [
-            "NUBOSIDAD PARCIAL, OCASIONALMENTE NUBLADO",
-            "DESPEJADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
-          [
-            "NUBLADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
             "NUBLADO"
           ]
         ]
@@ -2833,17 +2855,17 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          27.0,
           25.0,
-          26.0,
+          25.0,
           20.0,
-          23.0
+          22.0,
+          19.0
         ],
         "temperature_2m_min": [
-          null,
-          12.0,
           11.0,
+          10.0,
           13.0,
+          10.0,
           12.0
         ],
         "precipitation_sum": [
@@ -2869,16 +2891,13 @@
         ],
         "__summary_text": [
           [
-            "NUBOSIDAD PARCIAL VARIANDO A NUBLADO",
+            "DESPEJADO VARIANDO A NUBOSIDAD PARCIAL",
             "NUBLADO",
-            "NUBOSIDAD PARCIAL VARIANDO A DESPEJADO"
-          ],
-          [
-            "NUBLADO",
-            "NUBOSIDAD PARCIAL"
+            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL"
           ],
           [
             "NUBOSIDAD PARCIAL",
+            "DESPEJADO",
             "NUBLADO"
           ],
           [
@@ -2887,6 +2906,10 @@
           ],
           [
             "NUBOSIDAD PARCIAL",
+            "DESPEJADO",
+            "NUBLADO"
+          ],
+          [
             "NUBLADO"
           ]
         ]
@@ -2910,19 +2933,19 @@
           "2026-12-13"
         ],
         "temperature_2m_max": [
-          26.0,
-          26.0,
+          23.0,
           26.0,
           21.0,
           24.0,
+          19.0,
           null,
           null
         ],
         "temperature_2m_min": [
-          null,
-          15.0,
           14.0,
-          15.0,
+          12.0,
+          14.0,
+          12.0,
           13.0,
           null,
           null
@@ -2956,28 +2979,32 @@
         ],
         "__summary_text": [
           [
-            "NUBLADO"
-          ],
-          [
+            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL",
+            "NUBLADO VARIANDO A CUBIERTO",
             "NUBLADO",
             "NUBOSIDAD PARCIAL"
           ],
           [
             "NUBOSIDAD PARCIAL",
+            "DESPEJADO",
             "NUBLADO"
           ],
           [
             "NUBLADO"
           ],
           [
-            "NUBLADO",
-            "NUBOSIDAD PARCIAL"
+            "NUBOSIDAD PARCIAL",
+            "DESPEJADO",
+            "NUBLADO"
           ],
           [
-            "M&IACUTE;NIMA 12,1 HASTA 16 (LIGERAMENTE TEMPLADO)<BR>M&AACUTE;XIMA 20,1 HASTA 24 (TEMPLADO)"
+            "NUBLADO"
           ],
           [
             "M&IACUTE;NIMA 8,1 HASTA 12 (FRESCO)<BR>M&AACUTE;XIMA 20,1 HASTA 24 (TEMPLADO)"
+          ],
+          [
+            "M&IACUTE;NIMA 8,1 HASTA 12 (FRESCO)<BR>M&AACUTE;XIMA 24,1 HASTA 28 (MODERADAMENTE CALUROSO)"
           ]
         ]
       },
@@ -2999,17 +3026,17 @@
         ],
         "temperature_2m_max": [
           20.0,
-          20.0,
           21.0,
           19.0,
-          20.0
+          20.0,
+          16.0
         ],
         "temperature_2m_min": [
-          null,
           13.0,
           12.0,
           14.0,
-          12.0
+          12.0,
+          13.0
         ],
         "precipitation_sum": [
           0.0,
@@ -3020,7 +3047,7 @@
         ],
         "wind_speed_10m_max": [
           null,
-          null,
+          40.0,
           null,
           null,
           null
@@ -3034,17 +3061,19 @@
         ],
         "__summary_text": [
           [
-            "NUBLADO",
-            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL",
-            "NUBOSIDAD PARCIAL"
-          ],
-          [
+            "CUBIERTO",
             "NUBLADO",
             "NUBOSIDAD PARCIAL"
           ],
           [
             "NUBOSIDAD PARCIAL",
+            "DESPEJADO",
+            "NUBOSIDAD PARCIAL CON VIENTO ENTRE 25 Y 40 KM/H",
             "NUBLADO"
+          ],
+          [
+            "NUBLADO",
+            "NUBOSIDAD PARCIAL"
           ],
           [
             "NUBLADO",
@@ -3073,17 +3102,17 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          27.0,
-          26.0,
+          23.0,
           26.0,
           21.0,
-          24.0
+          24.0,
+          18.0
         ],
         "temperature_2m_min": [
-          null,
           14.0,
           12.0,
           14.0,
+          11.0,
           12.0
         ],
         "precipitation_sum": [
@@ -3091,7 +3120,7 @@
           0.0,
           0.0,
           0.0,
-          0.0
+          2.0
         ],
         "wind_speed_10m_max": [
           null,
@@ -3105,26 +3134,31 @@
           3,
           3,
           3,
-          3
+          61
         ],
         "__summary_text": [
           [
-            "NUBLADO",
-            "NUBLADO VARIANDO A CUBIERTO"
-          ],
-          [
+            "CUBIERTO VARIANDO A NUBOSIDAD PARCIAL",
+            "CUBIERTO",
             "NUBLADO",
             "NUBOSIDAD PARCIAL"
           ],
           [
             "NUBOSIDAD PARCIAL",
+            "DESPEJADO",
             "NUBLADO"
           ],
           [
             "NUBLADO"
           ],
           [
+            "NUBOSIDAD PARCIAL",
+            "DESPEJADO",
             "NUBLADO"
+          ],
+          [
+            "NUBLADO",
+            "NUBLADO Y CHUBASCOS AISLADOS"
           ]
         ]
       },
@@ -3145,25 +3179,25 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          25.0,
-          25.0,
+          23.0,
           25.0,
           20.0,
-          23.0
+          23.0,
+          18.0
         ],
         "temperature_2m_min": [
-          null,
+          14.0,
+          11.0,
           13.0,
-          12.0,
-          13.0,
-          11.0
+          11.0,
+          12.0
         ],
         "precipitation_sum": [
           0.0,
           0.0,
           0.0,
           0.0,
-          0.0
+          2.0
         ],
         "wind_speed_10m_max": [
           null,
@@ -3177,26 +3211,30 @@
           3,
           3,
           3,
-          3
+          61
         ],
         "__summary_text": [
           [
-            "NUBLADO",
-            "NUBLADO VARIANDO A CUBIERTO"
-          ],
-          [
+            "CUBIERTO",
             "NUBLADO",
             "NUBOSIDAD PARCIAL"
           ],
           [
             "NUBOSIDAD PARCIAL",
+            "DESPEJADO",
             "NUBLADO"
           ],
           [
             "NUBLADO"
           ],
           [
+            "NUBOSIDAD PARCIAL",
+            "DESPEJADO",
             "NUBLADO"
+          ],
+          [
+            "NUBLADO",
+            "NUBLADO Y CHUBASCOS AISLADOS"
           ]
         ]
       },
@@ -3217,25 +3255,25 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          24.0,
-          24.0,
+          23.0,
           25.0,
           21.0,
-          24.0
+          23.0,
+          19.0
         ],
         "temperature_2m_min": [
-          null,
+          14.0,
+          12.0,
           13.0,
           11.0,
-          12.0,
-          10.0
+          12.0
         ],
         "precipitation_sum": [
           0.0,
           0.0,
           0.0,
-          0.0,
-          0.0
+          2.0,
+          2.0
         ],
         "wind_speed_10m_max": [
           null,
@@ -3248,8 +3286,8 @@
           3,
           3,
           3,
-          3,
-          3
+          61,
+          61
         ],
         "__summary_text": [
           [
@@ -3258,20 +3296,20 @@
             "NUBOSIDAD PARCIAL"
           ],
           [
-            "NUBLADO",
-            "NUBOSIDAD PARCIAL"
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO"
           ],
           [
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO Y CHUBASCOS AISLADOS",
             "NUBOSIDAD PARCIAL",
             "NUBLADO"
           ],
           [
             "NUBLADO",
-            "NUBOSIDAD PARCIAL"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
+            "NUBLADO Y CHUBASCOS"
           ]
         ]
       },
@@ -3295,17 +3333,17 @@
         ],
         "temperature_2m_max": [
           20.0,
-          20.0,
           19.0,
+          17.0,
           18.0,
-          19.0,
+          17.0,
           null,
           null
         ],
         "temperature_2m_min": [
-          null,
           14.0,
           13.0,
+          14.0,
           13.0,
           12.0,
           null,
@@ -3314,8 +3352,8 @@
         "precipitation_sum": [
           0.0,
           0.0,
-          0.0,
-          0.0,
+          2.0,
+          2.0,
           0.0,
           0.0,
           0.0
@@ -3332,20 +3370,15 @@
         "weather_code": [
           3,
           3,
-          3,
-          3,
+          61,
+          61,
           3,
           0,
           0
         ],
         "__summary_text": [
           [
-            "NUBLADO",
-            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL",
-            "NUBOSIDAD PARCIAL"
-          ],
-          [
-            "CUBIERTO",
+            "NUBLADO VARIANDO A CUBIERTO",
             "NUBLADO"
           ],
           [
@@ -3354,17 +3387,23 @@
           ],
           [
             "NUBLADO",
-            "NUBOSIDAD PARCIAL"
+            "NUBLADO Y CHUBASCOS AISLADOS",
+            "NUBLADO Y CHUBASCOS"
           ],
           [
+            "NUBLADO Y CHUBASCOS",
             "NUBLADO",
             "NUBOSIDAD PARCIAL"
           ],
           [
-            "M&IACUTE;NIMA 12,1 HASTA 16 (LIGERAMENTE TEMPLADO)<BR>M&AACUTE;XIMA 16,1 HASTA 20 (MODERADAMENTE TEMPLADO)"
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO"
           ],
           [
-            "M&IACUTE;NIMA 12,1 HASTA 16 (LIGERAMENTE TEMPLADO)<BR>M&AACUTE;XIMA 16,1 HASTA 20 (MODERADAMENTE TEMPLADO)"
+            "M&IACUTE;NIMA 8,1 HASTA 12 (FRESCO)<BR>M&AACUTE;XIMA 16,1 HASTA 20 (MODERADAMENTE TEMPLADO)"
+          ],
+          [
+            "M&IACUTE;NIMA 8,1 HASTA 12 (FRESCO)<BR>M&AACUTE;XIMA 16,1 HASTA 20 (MODERADAMENTE TEMPLADO)"
           ]
         ]
       },
@@ -3385,25 +3424,25 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          24.0,
-          24.0,
+          23.0,
           24.0,
           20.0,
-          21.0
+          22.0,
+          18.0
         ],
         "temperature_2m_min": [
-          null,
-          13.0,
+          14.0,
           11.0,
           12.0,
+          10.0,
           11.0
         ],
         "precipitation_sum": [
           0.0,
           0.0,
-          0.0,
-          0.0,
-          0.0
+          2.0,
+          2.0,
+          2.0
         ],
         "wind_speed_10m_max": [
           null,
@@ -3415,16 +3454,11 @@
         "weather_code": [
           3,
           3,
-          3,
-          3,
-          3
+          61,
+          61,
+          61
         ],
         "__summary_text": [
-          [
-            "NUBLADO",
-            "NUBLADO VARIANDO A NUBOSIDAD PARCIAL",
-            "NUBOSIDAD PARCIAL"
-          ],
           [
             "NUBLADO",
             "NUBOSIDAD PARCIAL"
@@ -3434,11 +3468,20 @@
             "NUBLADO"
           ],
           [
+            "NUBLADO",
+            "NUBLADO Y CHUBASCOS AISLADOS",
+            "NUBLADO Y CHUBASCOS"
+          ],
+          [
+            "NUBLADO Y CHUBASCOS",
+            "NUBLADO Y CHUBASCOS AISLADOS",
+            "NUBOSIDAD PARCIAL",
             "NUBLADO"
           ],
           [
+            "NUBOSIDAD PARCIAL",
             "NUBLADO",
-            "NUBOSIDAD PARCIAL"
+            "NUBLADO Y CHUBASCOS"
           ]
         ]
       },
@@ -3459,23 +3502,23 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          25.0,
-          27.0,
+          26.0,
           24.0,
           21.0,
+          19.0,
           23.0
         ],
         "temperature_2m_min": [
-          null,
+          13.0,
           13.0,
           12.0,
           12.0,
           11.0
         ],
         "precipitation_sum": [
-          0.0,
           2.0,
           0.0,
+          2.0,
           2.0,
           2.0
         ],
@@ -3487,17 +3530,13 @@
           null
         ],
         "weather_code": [
-          3,
           61,
           3,
+          61,
           61,
           61
         ],
         "__summary_text": [
-          [
-            "NUBLADO",
-            "NUBOSIDAD PARCIAL"
-          ],
           [
             "NUBOSIDAD PARCIAL",
             "NUBLADO",
@@ -3508,12 +3547,16 @@
             "NUBLADO"
           ],
           [
-            "NUBOSIDAD PARCIAL",
+            "NUBLADO",
             "NUBLADO Y CHUBASCOS D&EACUTE;BILES"
           ],
           [
             "NUBLADO",
             "NUBOSIDAD PARCIAL",
+            "NUBLADO Y CHUBASCOS D&EACUTE;BILES"
+          ],
+          [
+            "NUBLADO",
             "NUBLADO Y CHUBASCOS D&EACUTE;BILES"
           ]
         ]
@@ -3535,23 +3578,23 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          23.0,
           21.0,
           20.0,
           18.0,
-          21.0
+          20.0,
+          19.0
         ],
         "temperature_2m_min": [
-          null,
           13.0,
           11.0,
           11.0,
-          10.0
+          10.0,
+          11.0
         ],
         "precipitation_sum": [
           2.0,
-          2.0,
           0.0,
+          2.0,
           2.0,
           2.0
         ],
@@ -3563,17 +3606,13 @@
           null
         ],
         "weather_code": [
-          95,
           61,
           3,
+          61,
           61,
           61
         ],
         "__summary_text": [
-          [
-            "NUBLADO",
-            "NUBLADO, CHUBASCOS Y PROBABLE TORMENTA EL&EACUTE;CTRICA"
-          ],
           [
             "NUBOSIDAD PARCIAL",
             "NUBLADO Y CHUBASCOS AISLADOS"
@@ -3582,6 +3621,11 @@
             "NUBLADO"
           ],
           [
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO Y CHUBASCOS D&EACUTE;BILES"
+          ],
+          [
+            "NUBLADO",
             "NUBOSIDAD PARCIAL",
             "NUBLADO Y CHUBASCOS D&EACUTE;BILES"
           ],
@@ -3609,18 +3653,18 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          21.0,
-          21.0,
-          22.0,
           20.0,
-          21.0
+          19.0,
+          17.0,
+          19.0,
+          18.0
         ],
         "temperature_2m_min": [
-          null,
+          13.0,
+          13.0,
           12.0,
-          10.0,
-          10.0,
-          11.0
+          12.0,
+          12.0
         ],
         "precipitation_sum": [
           2.0,
@@ -3637,18 +3681,13 @@
           null
         ],
         "weather_code": [
-          95,
+          61,
           61,
           61,
           61,
           61
         ],
         "__summary_text": [
-          [
-            "NUBLADO",
-            "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
-            "NUBLADO, CHUBASCOS Y PROBABLE TORMENTA EL&EACUTE;CTRICA"
-          ],
           [
             "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
             "NUBLADO Y CHUBASCOS AISLADOS",
@@ -3661,6 +3700,10 @@
           [
             "NUBLADO",
             "NUBLADO Y CHUBASCOS"
+          ],
+          [
+            "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
+            "NUBLADO"
           ],
           [
             "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
@@ -3685,23 +3728,23 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          20.0,
-          21.0,
-          21.0,
           19.0,
+          18.0,
+          16.0,
+          18.0,
           18.0
         ],
         "temperature_2m_min": [
-          null,
           12.0,
           11.0,
           11.0,
+          10.0,
           10.0
         ],
         "precipitation_sum": [
           2.0,
-          2.0,
           0.0,
+          2.0,
           2.0,
           2.0
         ],
@@ -3714,19 +3757,15 @@
         ],
         "weather_code": [
           61,
-          61,
           3,
+          61,
           61,
           61
         ],
         "__summary_text": [
           [
-            "NUBLADO Y CHUBASCOS D&EACUTE;BILES"
-          ],
-          [
             "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
-            "NUBLADO Y CHUBASCOS AISLADOS",
-            "NUBLADO"
+            "NUBOSIDAD PARCIAL"
           ],
           [
             "NUBLADO",
@@ -3738,7 +3777,11 @@
           ],
           [
             "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
-            "NUBOSIDAD PARCIAL",
+            "NUBLADO",
+            "NUBOSIDAD PARCIAL"
+          ],
+          [
+            "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
             "NUBLADO"
           ]
         ]
@@ -3760,18 +3803,18 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          23.0,
           21.0,
           19.0,
+          17.0,
           19.0,
-          20.0
+          19.0
         ],
         "temperature_2m_min": [
-          null,
           13.0,
+          11.0,
+          11.0,
           10.0,
-          10.0,
-          9.0
+          10.0
         ],
         "precipitation_sum": [
           2.0,
@@ -3796,10 +3839,6 @@
         ],
         "__summary_text": [
           [
-            "NUBLADO",
-            "NUBLADO Y CHUBASCOS"
-          ],
-          [
             "NUBLADO Y CHUBASCOS AISLADOS",
             "NUBLADO",
             "NUBOSIDAD PARCIAL"
@@ -3815,6 +3854,11 @@
           [
             "NUBLADO",
             "NUBLADO Y CHUBASCOS",
+            "NUBOSIDAD PARCIAL"
+          ],
+          [
+            "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
+            "NUBLADO",
             "NUBOSIDAD PARCIAL"
           ]
         ]
@@ -3836,18 +3880,18 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          21.0,
-          20.0,
-          18.0,
+          19.0,
+          17.0,
           16.0,
-          19.0
+          16.0,
+          18.0
         ],
         "temperature_2m_min": [
-          null,
-          12.0,
+          13.0,
+          11.0,
+          11.0,
           10.0,
-          10.0,
-          9.0
+          10.0
         ],
         "precipitation_sum": [
           2.0,
@@ -3864,7 +3908,7 @@
           null
         ],
         "weather_code": [
-          95,
+          61,
           61,
           61,
           61,
@@ -3872,27 +3916,27 @@
         ],
         "__summary_text": [
           [
-            "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
-            "NUBLADO, CHUBASCOS Y PROBABLE TORMENTA EL&EACUTE;CTRICA"
-          ],
-          [
             "NUBLADO Y CHUBASCOS AISLADOS",
-            "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
+            "NUBLADO",
             "NUBOSIDAD PARCIAL"
           ],
           [
             "NUBOSIDAD PARCIAL",
-            "NUBLADO",
             "NUBLADO Y CHUBASCOS",
             "NUBLADO Y CHUBASCOS D&EACUTE;BILES"
           ],
           [
+            "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
             "NUBLADO",
             "NUBLADO Y CHUBASCOS"
           ],
           [
             "NUBLADO",
             "NUBLADO Y CHUBASCOS"
+          ],
+          [
+            "NUBLADO",
+            "NUBLADO Y CHUBASCOS D&EACUTE;BILES"
           ]
         ]
       },
@@ -3914,24 +3958,24 @@
         ],
         "temperature_2m_max": [
           17.0,
-          19.0,
-          19.0,
           18.0,
-          20.0
+          16.0,
+          16.0,
+          18.0
         ],
         "temperature_2m_min": [
-          null,
-          11.0,
-          11.0,
+          13.0,
           12.0,
+          12.0,
+          10.0,
           9.0
         ],
         "precipitation_sum": [
           2.0,
           2.0,
-          2.0,
           0.0,
-          0.0
+          0.0,
+          2.0
         ],
         "wind_speed_10m_max": [
           null,
@@ -3943,28 +3987,31 @@
         "weather_code": [
           61,
           61,
-          61,
           3,
-          3
+          3,
+          61
         ],
         "__summary_text": [
           [
-            "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
-            "NUBLADO Y CHUBASCOS"
-          ],
-          [
             "NUBLADO Y CHUBASCOS",
-            "NUBLADO"
+            "NUBLADO",
+            "NUBOSIDAD PARCIAL"
           ],
           [
-            "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
-            "NUBLADO"
-          ],
-          [
+            "NUBLADO Y CHUBASCOS AISLADOS",
             "NUBLADO"
           ],
           [
             "NUBLADO",
+            "NUBOSIDAD PARCIAL"
+          ],
+          [
+            "NUBLADO",
+            "NUBOSIDAD PARCIAL"
+          ],
+          [
+            "NUBLADO",
+            "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
             "NUBOSIDAD PARCIAL"
           ]
         ]
@@ -3986,23 +4033,23 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          20.0,
           18.0,
           16.0,
           16.0,
-          16.0
+          16.0,
+          18.0
         ],
         "temperature_2m_min": [
-          null,
+          12.0,
           11.0,
-          11.0,
-          9.0,
+          10.0,
+          10.0,
           8.0
         ],
         "precipitation_sum": [
           2.0,
-          2.0,
           0.0,
+          2.0,
           2.0,
           2.0
         ],
@@ -4015,24 +4062,23 @@
         ],
         "weather_code": [
           61,
-          61,
           3,
+          61,
           61,
           61
         ],
         "__summary_text": [
           [
-            "NUBLADO",
+            "NUBLADO Y CHUBASCOS",
             "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO",
             "NUBLADO Y CHUBASCOS"
-          ],
-          [
-            "NUBLADO",
-            "NUBLADO Y CHUBASCOS D&EACUTE;BILES"
-          ],
-          [
-            "NUBLADO",
-            "NUBOSIDAD PARCIAL"
           ],
           [
             "NUBLADO",
@@ -4061,24 +4107,24 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          16.0,
           15.0,
           14.0,
           14.0,
-          16.0
+          16.0,
+          17.0
         ],
         "temperature_2m_min": [
-          null,
           10.0,
           10.0,
           9.0,
-          9.0
+          9.0,
+          7.0
         ],
         "precipitation_sum": [
           2.0,
           2.0,
-          2.0,
           0.0,
+          2.0,
           0.0
         ],
         "wind_speed_10m_max": [
@@ -4089,19 +4135,16 @@
           null
         ],
         "weather_code": [
-          95,
           61,
           61,
           3,
-          3
+          61,
+          2
         ],
         "__summary_text": [
           [
             "NUBLADO Y CHUBASCOS",
-            "NUBLADO, CHUBASCOS Y PROBABLE TORMENTA EL&EACUTE;CTRICA"
-          ],
-          [
-            "NUBLADO Y CHUBASCOS"
+            "NUBLADO"
           ],
           [
             "NUBLADO Y CHUBASCOS D&EACUTE;BILES"
@@ -4111,7 +4154,11 @@
             "NUBOSIDAD PARCIAL"
           ],
           [
+            "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
             "NUBLADO",
+            "NUBOSIDAD PARCIAL"
+          ],
+          [
             "NUBOSIDAD PARCIAL"
           ]
         ]
@@ -4135,16 +4182,16 @@
         "temperature_2m_max": [
           18.0,
           16.0,
-          16.0,
-          15.0,
-          16.0
+          17.0,
+          19.0,
+          22.0
         ],
         "temperature_2m_min": [
-          null,
+          10.0,
+          10.0,
           8.0,
           8.0,
-          6.0,
-          8.0
+          7.0
         ],
         "precipitation_sum": [
           2.0,
@@ -4169,19 +4216,16 @@
         ],
         "__summary_text": [
           [
-            "CUBIERTO Y LLUVIA D&EACUTE;BIL",
-            "NUBLADO Y CHUBASCOS",
-            "NUBLADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "CUBIERTO Y LLUVIA D&EACUTE;BIL",
             "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
             "NUBLADO"
           ],
           [
             "NUBLADO",
             "NUBLADO Y CHUBASCOS D&EACUTE;BILES"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO Y CHUBASCOS AISLADOS"
           ],
           [
             "NUBOSIDAD PARCIAL",
@@ -4209,25 +4253,25 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          17.0,
           18.0,
           16.0,
           18.0,
-          19.0
+          20.0,
+          22.0
         ],
         "temperature_2m_min": [
-          null,
           7.0,
-          5.0,
+          6.0,
+          6.0,
           4.0,
-          6.0
+          4.0
         ],
         "precipitation_sum": [
+          0.0,
           2.0,
           2.0,
-          2.0,
-          2.0,
-          2.0
+          0.0,
+          0.0
         ],
         "wind_speed_10m_max": [
           null,
@@ -4237,36 +4281,34 @@
           null
         ],
         "weather_code": [
+          3,
           61,
           61,
-          61,
-          61,
-          61
+          2,
+          2
         ],
         "__summary_text": [
           [
-            "NUBLADO Y CHUBASCOS",
-            "NUBLADO"
-          ],
-          [
             "NUBLADO",
             "NUBOSIDAD PARCIAL",
-            "NUBLADO Y CHUBASCOS D&EACUTE;BILES"
+            "DESPEJADO"
           ],
           [
             "DESPEJADO",
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO Y CHUBASCOS AISLADOS"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
             "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
+            "NUBLADO"
+          ],
+          [
             "NUBOSIDAD PARCIAL"
           ],
           [
             "NUBOSIDAD PARCIAL",
-            "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
-            "NUBLADO"
-          ],
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
-            "NUBLADO"
+            "DESPEJADO"
           ]
         ]
       },
@@ -4290,22 +4332,22 @@
           18.0,
           17.0,
           17.0,
-          17.0,
-          19.0
+          19.0,
+          20.0
         ],
         "temperature_2m_min": [
-          null,
+          9.0,
           9.0,
           7.0,
           7.0,
-          8.0
+          6.0
         ],
         "precipitation_sum": [
           2.0,
           2.0,
           2.0,
           2.0,
-          2.0
+          0.0
         ],
         "wind_speed_10m_max": [
           null,
@@ -4319,14 +4361,9 @@
           61,
           61,
           61,
-          61
+          2
         ],
         "__summary_text": [
-          [
-            "CUBIERTO",
-            "CUBIERTO Y LLUVIA D&EACUTE;BIL",
-            "NUBLADO Y CHUBASCOS D&EACUTE;BILES"
-          ],
           [
             "NUBLADO",
             "NUBLADO Y CHUBASCOS D&EACUTE;BILES"
@@ -4343,6 +4380,10 @@
           [
             "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
             "NUBLADO"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
+            "DESPEJADO"
           ]
         ]
       },
@@ -4364,20 +4405,20 @@
         ],
         "temperature_2m_max": [
           19.0,
-          19.0,
           18.0,
           18.0,
-          17.0
+          17.0,
+          15.0
         ],
         "temperature_2m_min": [
-          null,
+          9.0,
           10.0,
-          11.0,
-          10.0,
-          10.0
+          8.0,
+          7.0,
+          6.0
         ],
         "precipitation_sum": [
-          0.0,
+          2.0,
           2.0,
           2.0,
           2.0,
@@ -4391,17 +4432,13 @@
           null
         ],
         "weather_code": [
-          3,
+          61,
           61,
           61,
           61,
           61
         ],
         "__summary_text": [
-          [
-            "NUBOSIDAD PARCIAL",
-            "NUBLADO"
-          ],
           [
             "NUBLADO",
             "NUBLADO Y CHUBASCOS"
@@ -4411,10 +4448,14 @@
           ],
           [
             "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
-            "NUBLADO Y CHUBASCOS"
+            "NUBOSIDAD PARCIAL Y CHUBASCOS D&EACUTE;BILES"
           ],
           [
             "NUBOSIDAD PARCIAL",
+            "NUBLADO Y CHUBASCOS D&EACUTE;BILES"
+          ],
+          [
+            "NUBLADO",
             "NUBLADO Y CHUBASCOS D&EACUTE;BILES"
           ]
         ]
@@ -4436,61 +4477,61 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          12.0,
           15.0,
           12.0,
+          13.0,
           13.0,
           14.0
         ],
         "temperature_2m_min": [
-          null,
-          7.0,
-          8.0,
           6.0,
-          6.0
+          8.0,
+          5.0,
+          6.0,
+          7.0
         ],
         "precipitation_sum": [
+          2.0,
+          2.0,
+          2.0,
           0.0,
-          2.0,
-          2.0,
-          2.0,
           0.0
         ],
         "wind_speed_10m_max": [
           null,
           null,
-          40.0,
           null,
-          null
+          null,
+          40.0
         ],
         "weather_code": [
+          61,
+          61,
+          61,
           3,
-          61,
-          61,
-          61,
-          2
+          3
         ],
         "__summary_text": [
           [
-            "NUBOSIDAD PARCIAL",
-            "NUBOSIDAD PARCIAL VARIANDO A NUBLADO",
-            "NUBLADO"
+            "NUBLADO",
+            "NUBLADO Y CHUBASCOS AISLADOS"
           ],
           [
-            "NUBLADO",
-            "NUBLADO Y CHUBASCOS OCASIONALES"
-          ],
-          [
-            "NUBLADO",
             "CUBIERTO Y LLUVIA D&EACUTE;BIL",
-            "NUBLADO Y CHUBASCOS CON VIENTO ENTRE 25 Y 40 KM/H"
+            "CUBIERTO Y LLUVIA D&EACUTE;BIL VARIANDO A NUBLADO Y CHUBASCOS D&EACUTE;BILES",
+            "NUBLADO Y CHUBASCOS D&EACUTE;BILES"
           ],
           [
             "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
+            "NUBOSIDAD PARCIAL"
+          ],
+          [
+            "NUBOSIDAD PARCIAL",
             "NUBLADO"
           ],
           [
-            "NUBOSIDAD PARCIAL"
+            "NUBLADO",
+            "NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H"
           ]
         ]
       },
@@ -4511,63 +4552,60 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
+          16.0,
+          14.0,
           15.0,
-          18.0,
-          14.0,
-          14.0,
-          15.0
+          15.0,
+          14.0
         ],
         "temperature_2m_min": [
-          null,
-          8.0,
-          10.0,
           6.0,
-          7.0
+          8.0,
+          5.0,
+          5.0,
+          6.0
         ],
         "precipitation_sum": [
-          0.0,
           2.0,
           2.0,
           0.0,
-          2.0
+          0.0,
+          0.0
         ],
         "wind_speed_10m_max": [
           null,
           null,
           null,
-          60.0,
-          40.0
+          null,
+          null
         ],
         "weather_code": [
-          3,
           61,
           61,
           3,
-          61
+          3,
+          3
         ],
         "__summary_text": [
           [
-            "NUBOSIDAD PARCIAL",
-            "NUBOSIDAD PARCIAL VARIANDO A NUBLADO",
-            "NUBLADO"
+            "NUBLADO",
+            "NUBLADO Y CHUBASCOS AISLADOS"
           ],
           [
-            "NUBLADO",
+            "CUBIERTO Y LLUVIA D&EACUTE;BIL",
+            "CUBIERTO Y LLUVIA D&EACUTE;BIL VARIANDO A NUBLADO Y CHUBASCOS D&EACUTE;BILES",
             "NUBLADO Y CHUBASCOS D&EACUTE;BILES"
           ],
           [
-            "NUBLADO Y CHUBASCOS D&EACUTE;BILES",
-            "CUBIERTO Y LLUVIA D&EACUTE;BIL",
-            "NUBLADO Y CHUBASCOS"
-          ],
-          [
             "NUBLADO",
-            "NUBOSIDAD PARCIAL",
-            "NUBOSIDAD PARCIAL CON VIENTO ENTRE 40 Y 60 KM/H"
+            "NUBOSIDAD PARCIAL"
           ],
           [
-            "NUBLADO Y CHUBASCOS CON VIENTO ENTRE 25 Y 40 KM/H",
-            "NUBOSIDAD PARCIAL"
+            "NUBOSIDAD PARCIAL",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO"
           ]
         ]
       },
@@ -4588,28 +4626,28 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          11.0,
-          16.0,
-          11.0,
-          13.0,
-          14.0
+          14.0,
+          10.0,
+          15.0,
+          14.0,
+          13.0
         ],
         "temperature_2m_min": [
-          null,
-          5.0,
-          6.0,
-          5.0,
-          6.0
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          5.0
         ],
         "precipitation_sum": [
           2.0,
           2.0,
-          2.0,
           0.0,
+          2.0,
           2.0
         ],
         "wind_speed_10m_max": [
-          40.0,
+          null,
           null,
           null,
           null,
@@ -4618,32 +4656,28 @@
         "weather_code": [
           61,
           61,
+          2,
           61,
-          3,
           61
         ],
         "__summary_text": [
           [
-            "NUBLADO Y CHUBASCOS D&EACUTE;BILES CON VIENTO ENTRE 25 Y 40 KM/H",
             "NUBLADO",
-            "NUBOSIDAD PARCIAL"
+            "NUBLADO Y CHUBASCOS AISLADOS"
           ],
           [
             "NUBLADO",
-            "NUBLADO Y CHUBASCOS D&EACUTE;BILES"
+            "CUBIERTO Y LLUVIA D&EACUTE;BIL"
           ],
           [
-            "NUBLADO",
-            "CUBIERTO Y LLUVIA D&EACUTE;BIL",
-            "NUBLADO Y CHUBASCOS"
-          ],
-          [
-            "NUBLADO",
             "NUBOSIDAD PARCIAL"
           ],
           [
             "NUBOSIDAD PARCIAL",
             "NUBLADO",
+            "NUBLADO Y CHUBASCOS D&EACUTE;BILES"
+          ],
+          [
             "NUBLADO Y CHUBASCOS D&EACUTE;BILES"
           ]
         ]
@@ -4666,14 +4700,14 @@
         ],
         "temperature_2m_max": [
           24.0,
+          24.0,
           25.0,
           25.0,
-          26.0,
-          26.0
+          25.0
         ],
         "temperature_2m_min": [
-          null,
-          18.0,
+          20.0,
+          20.0,
           20.0,
           20.0,
           20.0
@@ -4681,49 +4715,43 @@
         "precipitation_sum": [
           2.0,
           2.0,
-          2.0,
+          0.0,
           2.0,
           2.0
         ],
         "wind_speed_10m_max": [
-          null,
+          60.0,
           40.0,
           40.0,
-          null,
+          40.0,
           null
         ],
         "weather_code": [
           61,
           61,
-          61,
+          3,
           61,
           61
         ],
         "__summary_text": [
           [
-            "NUBLADO, OCASIONALMENTE NUBOSIDAD PARCIAL",
-            "NUBLADO, OCASIONALMENTE NUBOSIDAD PARCIAL Y CHUBASCOS OCASIONALES",
+            "CUBIERTO Y LLUVIA CON VIENTO ENTRE 25 Y 40 KM/H",
+            "CUBIERTO Y LLUVIA FUERTE CON VIENTO ENTRE 25 Y 40 KM/H Y R&AACUTE;FAGAS DE VIENTO HASTA 60 KM/H",
+            "CUBIERTO Y LLUVIA VARIANDO A NUBLADO Y CHUBASCOS CON VIENTO ENTRE 25 Y 40 KM/H"
+          ],
+          [
+            "NUBLADO Y CHUBASCOS AISLADOS CON VIENTO ENTRE 25 Y 40 KM/H",
+            "NUBLADO"
+          ],
+          [
+            "NUBLADO",
+            "NUBLADO CON VIENTO ENTRE 25 Y 40 KM/H"
+          ],
+          [
+            "NUBLADO Y CHUBASCOS CON VIENTO ENTRE 25 Y 40 KM/H"
+          ],
+          [
             "NUBLADO Y CHUBASCOS"
-          ],
-          [
-            "CUBIERTO Y LLUVIA MODERADA",
-            "CUBIERTO Y LLUVIA FUERTE CON VIENTO ENTRE 25 Y 40 KM/H",
-            "CUBIERTO Y LLUVIA MODERADA CON VIENTO ENTRE 25 Y 40 KM/H"
-          ],
-          [
-            "NUBLADO, OCASIONALMENTE NUBOSIDAD PARCIAL Y CHUBASCOS CON VIENTO ENTRE 25 Y 40 KM/H",
-            "NUBOSIDAD PARCIAL, OCASIONALMENTE NUBLADO Y CHUBASCOS CON VIENTO ENTRE 25 Y 40 KM/H",
-            "NUBOSIDAD PARCIAL, OCASIONALMENTE NUBLADO",
-            "NUBOSIDAD PARCIAL, OCASIONALMENTE NUBLADO Y CHUBASCOS"
-          ],
-          [
-            "NUBOSIDAD PARCIAL, OCASIONALMENTE NUBLADO",
-            "NUBOSIDAD PARCIAL, OCASIONALMENTE NUBLADO Y CHUBASCOS",
-            "NUBLADO Y CHUBASCOS"
-          ],
-          [
-            "NUBLADO Y CHUBASCOS",
-            "NUBLADO, OCASIONALMENTE NUBOSIDAD PARCIAL Y CHUBASCOS"
           ]
         ]
       },
@@ -4744,50 +4772,47 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          19.0,
           18.0,
           18.0,
           18.0,
+          17.0,
           17.0
         ],
         "temperature_2m_min": [
-          null,
           16.0,
-          16.0,
-          16.0,
-          15.0
+          15.0,
+          15.0,
+          14.0,
+          14.0
         ],
         "precipitation_sum": [
+          0.0,
+          0.0,
+          0.0,
           2.0,
-          0.0,
-          0.0,
-          0.0,
-          2.0
+          0.0
         ],
         "wind_speed_10m_max": [
-          40.0,
+          null,
           null,
           null,
           null,
           null
         ],
         "weather_code": [
+          3,
+          3,
+          3,
           61,
-          3,
-          3,
-          3,
-          61
+          3
         ],
         "__summary_text": [
           [
-            "NUBLADO Y CHUBASCOS AISLADOS",
-            "NUBLADO Y CHUBASCOS AISLADOS CON VIENTO ENTRE 25 Y 40 KM/H",
+            "NUBLADO",
             "NUBOSIDAD PARCIAL"
           ],
           [
-            "NUBLADO"
-          ],
-          [
+            "NUBOSIDAD PARCIAL",
             "NUBLADO"
           ],
           [
@@ -4797,6 +4822,10 @@
           [
             "NUBLADO",
             "NUBLADO Y CHUBASCOS AISLADOS"
+          ],
+          [
+            "NUBLADO",
+            "NUBOSIDAD PARCIAL"
           ]
         ]
       },
@@ -4817,62 +4846,60 @@
           "2026-12-11"
         ],
         "temperature_2m_max": [
-          0.0,
           1.0,
           1.0,
-          2.0,
+          1.0,
+          1.0,
           1.0
         ],
         "temperature_2m_min": [
-          null,
-          0.0,
           -1.0,
-          1.0,
+          0.0,
+          0.0,
+          0.0,
           0.0
         ],
         "precipitation_sum": [
-          0.0,
           2.0,
           0.0,
+          0.5,
           0.0,
           0.0
         ],
         "wind_speed_10m_max": [
           null,
-          null,
           60.0,
+          null,
           null,
           null
         ],
         "weather_code": [
-          3,
           71,
           45,
           45,
-          45
+          3,
+          3
         ],
         "__summary_text": [
           [
-            "NUBOSIDAD PARCIAL VARIANDO A CUBIERTO",
-            "CUBIERTO"
-          ],
-          [
             "CUBIERTO VARIANDO A CUBIERTO Y NEBLINA",
             "CUBIERTO, NEBLINA Y CHUBASCOS DE AGUANIEVE",
-            "CUBIERTO Y NEBLINA"
+            "CUBIERTO Y NEBLINA VARIANDO A CUBIERTO"
           ],
           [
             "CUBIERTO",
-            "CUBIERTO CON VIENTO ENTRE 40 Y 60 KM/H",
             "NUBLADO CON VIENTO ENTRE 40 Y 60 KM/H",
-            "CUBIERTO Y NEBLINA CON VIENTO ENTRE 40 Y 60 KM/H"
-          ],
-          [
-            "CUBIERTO",
-            "CUBIERTO Y NEBLINA"
+            "NUBLADO CON VIENTO ENTRE 40 Y 60 KM/H VARIANDO A CUBIERTO Y NEBLINA"
           ],
           [
             "CUBIERTO Y NEBLINA",
+            "CUBIERTO, LLOVIZNA Y NIEBLA"
+          ],
+          [
+            "CUBIERTO",
+            "NUBLADO"
+          ],
+          [
             "CUBIERTO",
             "NUBLADO"
           ]
